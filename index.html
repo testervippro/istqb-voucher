@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voucher ISTQB 4tr - Oracle 4tr7</title>
+<style>
+  :root{--bg:#f6f8fb;--card:#fff;--text:#1b2430;--muted:#5d6b7c;--brand:#0b6bff;--ok:#12a150;--warn:#b45309;--line:#e3e8ef}
+  @media (prefers-color-scheme:dark){:root{--bg:#0f141b;--card:#18202a;--text:#e8edf3;--muted:#9aa7b6;--line:#2a3441;--warn:#f0b35a}}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+  header{text-align:center;padding:36px 0 16px}
+  .tag{display:inline-block;background:var(--brand);color:#fff;font-size:13px;padding:4px 12px;border-radius:99px}
+  h1{font-size:clamp(26px,6vw,38px);margin:14px 0 8px;line-height:1.2}
+  .sub{color:var(--muted);margin:0}
+  .tabs{display:flex;gap:8px;margin:20px 0;border-bottom:2px solid var(--line)}
+  .tabs button{flex:1;font:inherit;font-weight:600;font-size:16px;padding:12px;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;color:var(--muted);cursor:pointer}
+  .tabs button[aria-selected="true"]{color:var(--brand);border-bottom-color:var(--brand)}
+  .panel[hidden]{display:none}
+  .price{margin:8px auto 0;background:linear-gradient(160deg,rgba(11,107,255,.12),rgba(18,161,80,.10));border:3px solid var(--brand);border-radius:20px;padding:28px 20px;text-align:center;box-shadow:0 8px 28px rgba(11,107,255,.22)}
+  .price b{display:block;font-size:clamp(52px,14vw,84px);line-height:1.05;color:var(--brand);font-weight:800;letter-spacing:-.02em;margin:6px 0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:8px 0 0}
+  .grid .price{margin:0;min-width:0;padding:24px 12px}
+  .grid .price b{font-size:clamp(30px,9vw,46px);white-space:nowrap}
+  .more{display:inline-block;margin-top:10px;font-weight:600;font-size:14px}
+  .old{display:block;font-size:20px;color:var(--muted);text-decoration:line-through;text-decoration-thickness:2px}
+  .save{display:inline-block;margin:6px 0 4px;background:var(--ok);color:#fff;font-weight:700;font-size:16px;padding:6px 16px;border-radius:99px}
+  .price small{display:block;color:var(--muted)}
+  .btn{display:inline-block;margin:16px 4px 0;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;padding:12px 28px;border-radius:10px}
+  h2{margin:36px 0 12px;font-size:22px}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .pad{padding:16px 20px}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}
+  tr:last-child td{border-bottom:0}
+  th{background:rgba(11,107,255,.08);font-size:13px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted)}
+  .me{background:rgba(18,161,80,.16);font-weight:700;font-size:17px}
+  .ok{color:var(--ok);font-weight:600}
+  .scroll{overflow-x:auto}
+  ul{padding-left:20px;margin:0}li{margin:6px 0}
+  .note{font-size:12px;color:var(--muted);margin-top:10px}
+  img.cert{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+  .why{border-left:4px solid var(--warn);background:var(--card);padding:14px 18px;border-radius:0 12px 12px 0}
+  a{color:var(--brand)} a.btn{color:#fff}
+  footer{text-align:center;margin-top:40px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="tag">Bán voucher thi chứng chỉ</span>
+    <h1>Voucher ISTQB &amp; Oracle</h1>
+    <p class="sub">Chọn voucher bạn cần, nhắn Zalo hoặc Facebook để đặt.</p>
+  </header>
+
+  <div class="grid">
+    <div class="price">
+      <small>Voucher ISTQB (qua iSQI)</small>
+      <span class="old">Giá niêm yết ≈ 5.970.000đ</span>
+      <b>4.000.000đ</b>
+      <span class="save">Tiết kiệm ≈ 1.970.000đ</span>
+      <small>Thi qua Pearson VUE · hỗ trợ đặt lịch thi</small>
+      <a class="more" href="#istqb" data-tab="istqb">Xem chi tiết ISTQB ↓</a>
+    </div>
+    <div class="price">
+      <small>Voucher Oracle: Java, Cloud, SQL... tất cả các mã</small>
+      <span class="old">Giá hãng ≈ 6.390.000đ</span>
+      <b>4.700.000đ</b>
+      <span class="save">Tiết kiệm ≈ 1.690.000đ</span>
+      <small>Nhắn để chọn đúng mã thi bạn cần</small>
+      <a class="more" href="#oracle" data-tab="oracle">Xem chi tiết Oracle ↓</a>
+    </div>
+  </div>
+  <div style="text-align:center;margin-bottom:8px">
+    <a class="btn" href="https://zalo.me/086872635">Nhắn Zalo đặt voucher</a>
+    <a class="btn" style="background:#1877f2" href="https://www.facebook.com/thoai.kieu.79">Nhắn Facebook</a>
+  </div>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" id="t-istqb" aria-selected="true" aria-controls="p-istqb">ISTQB · 4.000.000đ</button>
+    <button role="tab" id="t-oracle" aria-selected="false" aria-controls="p-oracle">Oracle · 4.700.000đ</button>
+  </div>
+
+  <!-- ================= ISTQB ================= -->
+  <section class="panel" id="p-istqb" role="tabpanel" aria-labelledby="t-istqb">
+    <h2 style="margin-top:8px">iSQI và Pearson VUE là gì?</h2>
+    <div class="box pad">
+      <p style="margin-top:0"><b>iSQI</b> cung cấp các kỳ thi chứng chỉ được công nhận toàn cầu cho lĩnh vực kiểm thử phần mềm, phân tích nghiệp vụ, bảo mật IT, kiến trúc phần mềm... trong đó có ISTQB. Bạn có thể mua voucher thi ngay trên iSQI.</p>
+      <p style="margin-bottom:0"><b>Pearson VUE</b> là hệ thống đặt lịch và tổ chức thi. Voucher iSQI được dùng để đặt lịch thi qua tài khoản Pearson VUE, thi tại trung tâm khảo thí của Pearson VUE.</p>
+    </div>
+    <p class="note">Hai bên đi cùng nhau: mua voucher từ iSQI, rồi đặt lịch và thi qua Pearson VUE. Nguồn: <a href="https://www.pearsonvue.com/us/en/isqi.html">trang iSQI trên Pearson VUE</a>.</p>
+
+    <h2>So sánh giá</h2>
+    <div class="box scroll">
+      <table>
+        <tr><th>Nguồn</th><th>Giá</th></tr>
+        <tr class="me"><td>Voucher qua tôi</td><td class="ok">4.000.000đ</td></tr>
+        <tr><td>Mua trực tiếp trên iSQI</td><td>Hiển thị bằng USD, thay đổi theo quốc gia và hình thức thi<!-- TODO: điền giá VNĐ thực tế khi checkout --></td></tr>
+        <tr><td>Giá niêm yết ASTQB (Mỹ)</td><td>US$229 ≈ 5.970.000đ</td></tr>
+      </table>
+    </div>
+    <p class="note">Nguồn: <a href="https://astqb.org/istqb-faqs/what-is-the-price-of-an-istqb-exam/">ASTQB</a>, <a href="https://isqi.org/istqb-certification">iSQI</a>. Giá tham khảo, quy đổi theo tỷ giá khoảng 26.090đ/USD (Vietcombank bán ra, 15/10/2026), có thể thay đổi theo thời điểm.</p>
+
+    <h2>Quyền lợi khi thi qua iSQI</h2>
+    <div class="box pad">
+      <ul>
+        <li>Đặt lịch và quản lý lịch thi trong tài khoản Pearson VUE</li>
+        <li>Có gói thi lại <b>2TRY</b> (thêm một lần thi) khi mua voucher trên website iSQI, tùy kỳ thi và quốc gia</li>
+        <li>Được xin thêm 25% thời gian làm bài nếu không phải người bản ngữ (xin trước khi đặt lịch)</li>
+        <li>Có ngôn ngữ thi tiếng Anh và nhiều ngôn ngữ khác, tùy kỳ thi</li>
+      </ul>
+    </div>
+    <p class="note">Điều kiện áp dụng theo iSQI. Lịch đã đặt dưới 24 giờ không thể hủy hoặc đổi.</p>
+
+    <h2>Tôi cũng đã thi ISTQB</h2>
+    <div class="box pad">
+      <p style="margin-top:0">Chứng chỉ <b>ISTQB® Certified Tester - Foundation Level</b> do iSQI cấp ngày 05/05/2022, xem trực tiếp trên hệ thống của iSQI.</p>
+      <a href="https://skillshub.isqi.org/7c0a7bf8-1113-4c07-a21b-62b24624378c#gs.011hy7"><img class="cert" src="img/istqb-cert.png" alt="Chứng chỉ ISTQB Certified Tester - Foundation Level" loading="lazy"></a>
+      <a class="btn" style="margin-left:0" href="https://skillshub.isqi.org/7c0a7bf8-1113-4c07-a21b-62b24624378c#gs.011hy7">Xác thực chứng chỉ ISTQB trên hệ thống iSQI</a>
+    </div>
+
+    <h2>Link tham khảo</h2>
+    <div class="box pad">
+      <ul>
+        <li><a href="https://isqi.org/istqb-certification">iSQI: ISTQB Certification Exams</a></li>
+        <li><a href="https://isqi.org/ISTQB-Certified-Tester-Foundation-Level-4.0-CTFL/CT-FL-4.2590">iSQI: ISTQB Foundation Level 4.0 (CTFL)</a></li>
+        <li><a href="https://www.pearsonvue.com/us/en/isqi.html">Pearson VUE: iSQI Certification Exams</a></li>
+        <li><a href="https://astqb.org/istqb-faqs/what-is-the-price-of-an-istqb-exam/">ASTQB: giá thi ISTQB</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= ORACLE ================= -->
+  <section class="panel" id="p-oracle" role="tabpanel" aria-labelledby="t-oracle" hidden>
+    <h2 style="margin-top:8px">So sánh với giá hãng</h2>
+    <div class="box scroll">
+      <table>
+        <tr><th>Nguồn</th><th>Giá</th></tr>
+        <tr class="me"><td>Voucher qua tôi</td><td class="ok">4.700.000đ</td></tr>
+        <tr><td>Giá hãng Oracle</td><td>US$245 ≈ 6.390.000đ mỗi lượt thi</td></tr>
+      </table>
+    </div>
+    <p class="note">Nguồn: <a href="https://www.oracle.com/education/certification/guidelines/">Oracle Certification Program Guidelines</a>. Quy đổi theo tỷ giá khoảng 26.090đ/USD (Vietcombank bán ra, 15/10/2026). Giá hãng có thể khác theo từng kỳ thi, đơn vị tiền tệ và tỷ giá, bạn nên kiểm tra lại trên Oracle / Pearson VUE.</p>
+
+    <h2>Vì sao voucher của tôi rẻ hơn?</h2>
+    <div class="why">
+      <p style="margin:0 0 8px">Voucher bán ra có <b>thời hạn sử dụng ngắn hơn 6 tháng</b>, vì vậy giá thấp hơn so với giá hãng.</p>
+      <p style="margin:0">Bạn nên chọn mã thi và đặt lịch sớm trong thời hạn này. Hỏi tôi hạn dùng chính xác của từng voucher trước khi mua.</p>
+    </div>
+
+    <h2>Tôi cũng đã thi Oracle</h2>
+    <div class="box pad">
+      <p style="margin-top:0">Chứng chỉ <b>Oracle Certified Professional: Java SE 17 Developer</b>, cấp ngày 01/01/2024, có thể xác thực trực tiếp trên hệ thống Oracle.</p>
+      <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C11E6788DE2085FE55AE7E7D264F969137A055DA906669764DF380D9970A41D7"><img class="cert" src="img/oracle-cert.png" alt="Chứng chỉ Oracle Certified Professional: Java SE 17 Developer" loading="lazy"></a>
+      <a class="btn" style="margin-left:0" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C11E6788DE2085FE55AE7E7D264F969137A055DA906669764DF380D9970A41D7">Xác thực chứng chỉ Oracle trên hệ thống Oracle</a>
+    </div>
+
+    <h2>Link tham khảo</h2>
+    <div class="box pad">
+      <ul>
+        <li><a href="https://www.oracle.com/education/certification/guidelines/">Oracle: Certification Program Guidelines</a></li>
+        <li><a href="https://docs.oracle.com/en/education/customer-success/digital-learning-kit/ml-cert-faq/topics/ExamAttemptPurchases.html">Oracle: Exam Attempt Purchases</a></li>
+        <li><a href="https://blogs.oracle.com/oracleuniversity/post/what-does-it-cost-to-get-oracle-certified">Oracle University: chi phí lấy chứng chỉ Oracle</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>Kết nối: <a href="https://zalo.me/086872635">Zalo</a> · <a href="https://www.facebook.com/thoai.kieu.79">Facebook</a></p>
+    <p>Đơn vị bán lại voucher, không phải đại diện chính thức của ISTQB, iSQI, Oracle hay Pearson VUE.</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var tabs=[{b:document.getElementById('t-istqb'),p:document.getElementById('p-istqb'),k:'istqb'},
+            {b:document.getElementById('t-oracle'),p:document.getElementById('p-oracle'),k:'oracle'}];
+  function show(k){
+    tabs.forEach(function(t){
+      var on=t.k===k;
+      t.b.setAttribute('aria-selected',on);
+      t.p.hidden=!on;
+    });
+    try{history.replaceState(null,'','#'+k)}catch(e){}
+  }
+  tabs.forEach(function(t){t.b.addEventListener('click',function(){show(t.k)})});
+  Array.prototype.forEach.call(document.querySelectorAll('.more'),function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      show(a.getAttribute('data-tab'));
+      document.querySelector('.tabs').scrollIntoView({behavior:'smooth'});
+    });
+  });
+  show(location.hash==='#oracle'?'oracle':'istqb');
+})();
+</script>
+</body>
+</html>
